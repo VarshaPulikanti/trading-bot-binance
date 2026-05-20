@@ -1,0 +1,33 @@
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Side validated: BUY
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Order type validated: MARKET
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Quantity validated: 0.001
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Symbol validated: ETHUSDT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Side validated: SELL
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Order type validated: LIMIT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Quantity validated: 0.01
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Price validated: 3000.0
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Side validated: BUY
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Order type validated: LIMIT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Quantity validated: 0.001
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Side validated: BUY
+2026-05-20 08:28:29 | DEBUG    | trading_bot | Order type validated: MARKET
+2026-05-20 08:28:34 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 08:28:34 | DEBUG    | trading_bot | Side validated: BUY
+2026-05-20 08:28:34 | DEBUG    | trading_bot | Order type validated: LIMIT
+2026-05-20 08:28:34 | DEBUG    | trading_bot | Quantity validated: 0.001
+2026-05-20 08:28:34 | ERROR    | trading_bot | Validation failed: Price is required for LIMIT orders.
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Side validated: BUY
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Order type validated: MARKET
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Quantity validated: 0.001
+2026-05-20 14:12:57 | ERROR    | trading_bot | Client initialisation failed: API key and secret are required. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Symbol validated: BTCUSDT
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Side validated: SELL
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Order type validated: LIMIT
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Quantity validated: 0.001
+2026-05-20 14:12:57 | DEBUG    | trading_bot | Price validated: 70000.0
+2026-05-20 14:12:57 | ERROR    | trading_bot | Client initialisation failed: API key and secret are required. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
